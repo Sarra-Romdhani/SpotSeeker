@@ -1,0 +1,136 @@
+{
+  "hash": "7bdff1df",
+  "configHash": "2ba457f6",
+  "lockfileHash": "6123ad7d",
+  "browserHash": "75229cb4",
+  "optimized": {
+    "@angular/common": {
+      "src": "../../../../../node_modules/@angular/common/fesm2022/common.mjs",
+      "file": "@angular_common.js",
+      "fileHash": "3760aa63",
+      "needsInterop": false
+    },
+    "@angular/core": {
+      "src": "../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "cc3795b9",
+      "needsInterop": false
+    },
+    "@angular/fire/auth": {
+      "src": "../../../../../node_modules/@angular/fire/fesm2022/angular-fire-auth.mjs",
+      "file": "@angular_fire_auth.js",
+      "fileHash": "5ca52e11",
+      "needsInterop": false
+    },
+    "@angular/fire/compat": {
+      "src": "../../../../../node_modules/@angular/fire/fesm2022/angular-fire-compat.mjs",
+      "file": "@angular_fire_compat.js",
+      "fileHash": "7df9ac34",
+      "needsInterop": false
+    },
+    "@angular/fire/compat/auth": {
+      "src": "../../../../../node_modules/@angular/fire/fesm2022/angular-fire-compat-auth.mjs",
+      "file": "@angular_fire_compat_auth.js",
+      "fileHash": "183019c8",
+      "needsInterop": false
+    },
+    "@angular/fire/compat/firestore": {
+      "src": "../../../../../node_modules/@angular/fire/fesm2022/angular-fire-compat-firestore.mjs",
+      "file": "@angular_fire_compat_firestore.js",
+      "fileHash": "c9b1e9d8",
+      "needsInterop": false
+    },
+    "@angular/fire/compat/storage": {
+      "src": "../../../../../node_modules/@angular/fire/fesm2022/angular-fire-compat-storage.mjs",
+      "file": "@angular_fire_compat_storage.js",
+      "fileHash": "9668a78c",
+      "needsInterop": false
+    },
+    "@angular/forms": {
+      "src": "../../../../../node_modules/@angular/forms/fesm2022/forms.mjs",
+      "file": "@angular_forms.js",
+      "fileHash": "10395489",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "6e02820f",
+      "needsInterop": false
+    },
+    "@angular/router": {
+      "src": "../../../../../node_modules/@angular/router/fesm2022/router.mjs",
+      "file": "@angular_router.js",
+      "fileHash": "b7f43b6c",
+      "needsInterop": false
+    },
+    "angular-highcharts": {
+      "src": "../../../../../node_modules/angular-highcharts/fesm2022/angular-highcharts.mjs",
+      "file": "angular-highcharts.js",
+      "fileHash": "b0313f7f",
+      "needsInterop": false
+    },
+    "jquery": {
+      "src": "../../../../../node_modules/jquery/dist/jquery.js",
+      "file": "jquery.js",
+      "fileHash": "b91ac415",
+      "needsInterop": true
+    },
+    "rxjs": {
+      "src": "../../../../../node_modules/rxjs/dist/esm5/index.js",
+      "file": "rxjs.js",
+      "fileHash": "029f4b94",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "index.esm-PMDCL7XV": {
+      "file": "index__esm-PMDCL7XV.js"
+    },
+    "chunk-GIYWQD2F": {
+      "file": "chunk-GIYWQD2F.js"
+    },
+    "chunk-JKJI5ANS": {
+      "file": "chunk-JKJI5ANS.js"
+    },
+    "chunk-KE2YHXED": {
+      "file": "chunk-KE2YHXED.js"
+    },
+    "chunk-TXXBZKTH": {
+      "file": "chunk-TXXBZKTH.js"
+    },
+    "chunk-ZWMQZG3X": {
+      "file": "chunk-ZWMQZG3X.js"
+    },
+    "chunk-D6NO2LUE": {
+      "file": "chunk-D6NO2LUE.js"
+    },
+    "chunk-EA3HICGX": {
+      "file": "chunk-EA3HICGX.js"
+    },
+    "chunk-LFEZWVCY": {
+      "file": "chunk-LFEZWVCY.js"
+    },
+    "chunk-5BN2F4LQ": {
+      "file": "chunk-5BN2F4LQ.js"
+    },
+    "chunk-TSK3VUKW": {
+      "file": "chunk-TSK3VUKW.js"
+    },
+    "chunk-VKOCHNMO": {
+      "file": "chunk-VKOCHNMO.js"
+    },
+    "chunk-EEYNGAFT": {
+      "file": "chunk-EEYNGAFT.js"
+    },
+    "chunk-LQ7JEHJ2": {
+      "file": "chunk-LQ7JEHJ2.js"
+    },
+    "chunk-LHRTKJE6": {
+      "file": "chunk-LHRTKJE6.js"
+    },
+    "chunk-Y6Q6HMFU": {
+      "file": "chunk-Y6Q6HMFU.js"
+    }
+  }
+}
